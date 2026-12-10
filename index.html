@@ -1,11 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Medi - Medicine Expiry Reminder</title>
+
+<title>Doselyn - Medicine Expiry Reminder</title>
+
+<meta name="description" content="Doselyn helps you track medicine expiry dates and manage your medicines with timely reminders.">
 
 <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f9f8;
+    color: #243b3b;
+}
+
+header {
+    background: #087f72;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 42px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin: 8px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #087f72;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+ne-height: 1.7;
+    max-width: 600px;
+    margin: auto;
+}
+
+.button {
+    display: inline-block;
+    background: #087f72;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    margin-top: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #05645a;
+}
+
+.features {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.features h2 {
+    margin-bottom: 25px;
+    color: #087f72;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #087f72;
+}
+
+.about {
+    padding: 40px 20px;
+    text-align: center;
+    background: #e5f3f0;
+    line-height: 1.8;
+}
+
+.download-section {
+    text-align: center;
+    padding:<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Doselyn - Medicine Expiry Reminder</title>
+
+<meta name="description" content="Doselyn helps you track medicine expiry dates and manage your medicines with timely reminders.">
+
+<style>
+
 * {
     margin: 0;
     padding: 0;
@@ -65,6 +182,11 @@ header p {
     border-radius: 8px;
     margin-top: 25px;
     font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #05645a;
 }
 
 .features {
@@ -98,6 +220,20 @@ header p {
     line-height: 1.8;
 }
 
+.download-section {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.download-section h2 {
+    color: #087f72;
+    margin-bottom: 15px;
+}
+
+.download-section p {
+    line-height: 1.7;
+}
+
 footer {
     background: #087f72;
     color: white;
@@ -105,84 +241,212 @@ footer {
     padding: 25px;
     line-height: 1.8;
 }
+
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
+
     <div class="logo">💊</div>
-    <h1>Medi</h1>
+
+    <h1>Doselyn</h1>
+
     <p>Medicine Expiry Reminder</p>
+
 </header>
 
+
+<!-- HERO SECTION -->
+
 <section class="hero">
+
     <h2>Never Miss a Medicine Expiry Date!</h2>
 
     <p>
-    Medi helps you keep track of medicine expiry dates
+    Doselyn helps you keep track of medicine expiry dates
     and reminds you to check medicines before they expire.
     Stay organised and manage your medicine storage
     more responsibly.
     </p>
 
-    <a href="#download" class="button">
-        Download Medi App
+    <a href="https://github.com/medi-healthcare/Medi/releases/download/v1.0.0/Medi-v1.0.0.apk"
+       class="button">
+
+       Download Doselyn App
+
     </a>
+
 </section>
 
+
+<!-- FEATURES -->
+
 <section class="features">
+
     <h2>Our Features</h2>
 
     <div class="card">
+
         <h3>📅 Expiry Date Tracking</h3>
-        <p>Keep track of the expiry dates of your medicines.</p>
+
+        <p>
+        Keep track of the expiry dates of your medicines.
+        </p>
+
     </div>
 
+
     <div class="card">
+
         <h3>🔔 Expiry Reminders</h3>
-        <p>Receive reminders about medicines approaching their expiry dates.</p>
+
+        <p>
+        Receive reminders about medicines approaching their expiry dates.
+        </p>
+
     </div>
 
+
     <div class="card">
+
         <h3>💊 Medicine Management</h3>
-        <p>Organise your medicine information in one place.</p>
+
+        <p>
+        Organise your medicine information in one place.
+        </p>
+
     </div>
 
+
     <div class="card">
+
         <h3>❤️ Easy to Use</h3>
-        <p>A simple and user-friendly medicine management experience.</p>
+
+        <p>
+        A simple and user-friendly medicine management experience.
+        </p>
+
     </div>
+
 </section>
 
+
+<!-- ABOUT -->
+
 <section class="about">
-    <h2>About Medi</h2>
+
+    <h2>About Doselyn</h2>
+
     <p>
-    Medi is designed to help individuals and families
+    Doselyn is designed to help individuals and families
     monitor medicine expiry dates more conveniently.
     Our goal is to encourage safer medicine storage
     through timely reminders and better organisation.
     </p>
+
 </section>
 
-<section class="hero" id="download">
-    <h2>Get Medi Today!</h2>
-    <p>Keep your medicines organised with Medi.</p>
 
-    <p style="margin-top:15px;">
-        APK download will be available soon.
+<!-- DOWNLOAD SECTION -->
+
+<section class="download-section" id="download">
+
+    <h2>Get Doselyn Today!</h2>
+
+    <p>
+    Keep your medicines organised with Doselyn.
     </p>
+
+    <a href="https://github.com/medi-healthcare/Medi/releases/download/v1.0.0/Medi-v1.0.0.apk"
+       class="button">
+
+       📥 Download Doselyn APK
+
+    </a>
+
+    <p style="margin-top:15px; font-size:13px;">
+
+    Android Application | Version 1.0.0
+
+    </p>
+
 </section>
+
+
+<!-- FOOTER -->
 
 <footer>
-    <h3>Medi</h3>
+
+    <h3>Doselyn</h3>
+
     <p>Medicine Expiry Reminder</p>
+
     <p>Developed with ❤️</p>
-    <p>© 2026 Medi. All Rights Reserved.</p>
+
+    <p>© 2026 Doselyn. All Rights Reserved.</p>
+
 </footer>
 
 </body>
-  </html>
-<a href="https://github.com/medi-healthcare/Medi/releases/download/v1.0.0/Medi-v1.0.0.apk" class="button">
-    Download Medi App
-</a>
+</html>￼Enter 55px 20px;
+}
+
+.download-section h2 {
+    color: #087f72;
+    margin-bottom: 15px;
+}
+
+.download-section p {
+    line-height: 1.7;
+}
+
+footer {
+    background: #087f72;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">💊</div>
+
+    <h1>Doselyn</h1>
+
+    <p>Medicine Expiry Reminder</p>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <h2>Never Miss a Medicine Expiry Date!</h2>
+
+    <p>
+    Doselyn helps you keep track of medicine expiry dates
+    and reminds you to check medicines before they expire.
+    Stay organised and manage your medicine storage
+    more responsibly.
+    </p>
+
+    <a href="https://github.com/medi-healthcare/Medi/releases/download/v1.0.0/Medi-v1.0.0.apk"
+       class="button">
+
+       Download Doselyn App
+
+    </a>
+
